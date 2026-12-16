@@ -1,0 +1,34 @@
+{
+  "welcome": {
+    "video": "welcome/welcome-intro-v1.mp4",
+    "poster": "welcome/welcome-poster-v1.jpg"
+  },
+  "loginV16": {
+    "pu-mark.png": "login-v16/pu-mark.png",
+    "0.jpg": "login-v16/0.jpg",
+    "1.jpg": "login-v16/1.jpg",
+    "2.jpg": "login-v16/2.jpg",
+    "3.jpg": "login-v16/3.jpg",
+    "bodhi.png": "login-v16/bodhi.webp",
+    "brand/city.webp": "login-v16/brand/city.webp",
+    "brand/leaf.png": "login-v16/brand/leaf.png",
+    "brand/puteam.png": "login-v16/brand/puteam.png",
+    "brand/sky.webp": "login-v16/brand/sky.webp",
+    "brew.png": "login-v16/brew.webp",
+    "coffee.png": "login-v16/coffee.webp",
+    "icon.png": "login-v16/icon.webp",
+    "logo.png": "login-v16/logo.webp",
+    "people.png": "login-v16/people.webp",
+    "poster.jpg": "login-v16/poster.jpg",
+    "proposal.png": "login-v16/proposal.webp",
+    "set.png": "login-v16/set.webp",
+    "skyline.jpg": "login-v16/skyline.jpg"
+  },
+  "websiteV13": {
+    "connection.webp": "website-v13/connection.webp",
+    "puteam.png": "website-v13/puteam.png",
+    "A.webp": "website-v13/A.webp",
+    "people.webp": "website-v13/people.webp",
+    "leaf.png": "website-v13/leaf.png"
+  }
+}
