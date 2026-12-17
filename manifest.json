@@ -30,5 +30,8 @@
     "A.webp": "website-v13/A.webp",
     "people.webp": "website-v13/people.webp",
     "leaf.png": "website-v13/leaf.png"
+  },
+  "onboardingV3": {
+    "scene-bodhi-dawn.webp": "onboarding-v3/scene-bodhi-dawn.webp"
   }
 }
