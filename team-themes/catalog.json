@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-17.2",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/aihuanxi/puteam-public-assets@v3/team-themes/",
+  "themes": [
+    {
+      "id": "song-craft",
+      "title": "大宋百工",
+      "description": "宋代市井百业匠人风，古韵雅致的团队群像。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "主事掌柜·苏文简"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "总账算师·赵元亨"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "工造主审·马砺锋"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "定样师·许阿宁"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "木作匠造·李守拙"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "纹样画师·周锦纹"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "验货师·冯九娘"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "掌钥库司·王承基"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "驰驿信使·崔小乙"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "考订书吏·陈知微"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "招幌画师·孙红绡"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "估市算师·何念珠"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "契书师·郑守约"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "荐才牙人·沈知遇"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "茶博士·柳桃儿"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "典籍典守·祝云章"
+        }
+      ]
+    },
+    {
+      "id": "northern-song",
+      "title": "北宋名士",
+      "description": "北宋文臣名家水墨肖像，儒雅干练的协作阵容。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "苏轼"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "王安石"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "程颢"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "范仲淹"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "沈括"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "张择端"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "张载"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "毕昇"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "曾巩"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "黄庭坚"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "柳永"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "苏辙"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "包拯"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "韩琦"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "晏殊"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "欧阳修"
+        }
+      ]
+    },
+    {
+      "id": "tea-coffee-house",
+      "title": "茶咖物语",
+      "description": "精品茶饮与咖啡特调插画，轻松明快的日常陪伴。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "拿铁"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "美式"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "乌龙"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "白兰地"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "冷萃"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "冻顶乌龙"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "柠檬红茶"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "麦茶"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "水仙"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "朗姆"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "香槟"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "雪莉"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "银针"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "白牡丹"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "大吉岭"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "茉莉"
+        }
+      ]
+    },
+    {
+      "id": "starlight-guild",
+      "title": "星澜幻境",
+      "description": "二次元幻想角色立绘，鲜活灵动的团队形象。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "心"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "绯雪"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "露西"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "爱弥斯"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "西格莉卡"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "莉莉"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "清宵"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "千咲"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "穗穗"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "嘉贝莉娜"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "达妮娅"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "莫宁"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "锁暝"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "洛瑟菈"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "卜灵"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "秧秧·玄翎"
+        }
+      ]
+    },
+    {
+      "id": "fairytale-cast",
+      "title": "童话奇境",
+      "description": "经典动画角色造型，温暖活泼的创意小队。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "精灵"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "木法沙"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "猫头鹰"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "莫阿娜"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "小宏"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "乐佩"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "朱迪"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "阿修"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "艾米莉亚"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "迈罗"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "米格"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "尼克"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "木兰"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "大白"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "葛士华"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "贝儿"
+        }
+      ]
+    },
+    {
+      "id": "global-studio",
+      "title": "现代职场",
+      "description": "国际现代职场写实肖像，简约专业的商务风格。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "Vera"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "Owen"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "Evan"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "Leo"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "Cody"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "Ada"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "Quinn"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "Otto"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "Miles"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "Ray"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "Mia"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "Wade"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "Lex"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "Tess"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "Iris"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "Hugo"
+        }
+      ]
+    },
+    {
+      "id": "hall-of-fame",
+      "title": "时代群星",
+      "description": "世界商界与科技名人漫画肖像，大师级梦之队。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "巴菲特"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "马斯克"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "黄仁勋"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "乔布斯"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "林纳斯·托瓦兹"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "乔纳森·艾维"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "张瑞敏"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "比尔·盖茨"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "稻盛和夫"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "爱因斯坦"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "贝索斯"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "查理·芒格"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "奥巴马"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "董明珠"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "奥黛丽·赫本"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "比尔·奈"
+        }
+      ]
+    },
+    {
+      "id": "palace-court",
+      "title": "紫禁风华",
+      "description": "古典宫廷人物造型，戏感十足的职场角色。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "苏培盛"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "乌拉那拉宜修"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "端妃"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "甄嬛"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "温实初"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "齐妃"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "沈眉庄"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "小允子"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "敬妃"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "曹琴默"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "华妃"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "果子狸"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "叶澜依"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "太后"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "崔槿汐"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "剪秋"
+        }
+      ]
+    },
+    {
+      "id": "football-legends",
+      "title": "绿茵传奇",
+      "description": "世界足坛传奇名宿插画，默契冲锋的冠军阵容。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "梅西"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "内马尔"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "马尔蒂尼"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "皮尔洛"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "罗纳尔多"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "罗纳尔迪尼奥"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "布冯"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "齐达内"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "卡卡"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "C罗"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "贝克汉姆"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "亨利"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "哈维"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "弗格森爵士"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "巴拉克"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "伊涅斯塔"
+        }
+      ]
+    }
+  ]
+}
