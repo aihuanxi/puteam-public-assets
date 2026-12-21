@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-21.1",
-  "cdnBase": "https://cdn.jsdelivr.net/gh/aihuanxi/puteam-public-assets@1833f792bfd4c22ed72e93d28c3c0f8fd686b8d9/team-themes/",
+  "revision": "2026-12-21.2",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/aihuanxi/puteam-public-assets@74645d7be23e723b8f12fc3658f99f05ab1664af/team-themes/",
   "themes": [
     {
       "id": "song-craft",
-      "revision": "2026-12-17.2",
+      "revision": "2026-12-21.2",
       "title": "大宋百工",
       "description": "宋代市井百业匠人风，古韵雅致的团队群像。",
       "people": [
@@ -72,12 +72,32 @@
         {
           "roleId": "knowledge_operator",
           "displayName": "典籍典守·祝云章"
+        },
+        {
+          "role": "财税顾问",
+          "displayName": "律例师爷·张持衢",
+          "avatar": "song-craft/tax.webp"
+        },
+        {
+          "role": "心理咨询师",
+          "displayName": "解语师·赵安宁",
+          "avatar": "song-craft/support.webp"
+        },
+        {
+          "role": "教师",
+          "displayName": "清明教习·韩雨桐",
+          "avatar": "song-craft/teacher.webp"
+        },
+        {
+          "role": "营养师",
+          "displayName": "调膳师·华若琳",
+          "avatar": "song-craft/nutrition.webp"
         }
       ]
     },
     {
       "id": "northern-song",
-      "revision": "2026-12-17.2",
+      "revision": "2026-12-21.2",
       "title": "北宋名士",
       "description": "北宋文臣名家水墨肖像，儒雅干练的协作阵容。",
       "people": [
@@ -144,6 +164,11 @@
         {
           "roleId": "knowledge_operator",
           "displayName": "欧阳修"
+        },
+        {
+          "role": "首席财务官",
+          "displayName": "褚星河",
+          "avatar": "northern-song/cfo.webp"
         }
       ]
     },
@@ -221,7 +246,7 @@
     },
     {
       "id": "starlight-guild",
-      "revision": "2026-12-17.2",
+      "revision": "2026-12-21.2",
       "title": "星澜幻境",
       "description": "二次元幻想角色立绘，鲜活灵动的团队形象。",
       "people": [
@@ -288,6 +313,26 @@
         {
           "roleId": "knowledge_operator",
           "displayName": "秧秧·玄翎"
+        },
+        {
+          "role": "传播专员",
+          "displayName": "琳奈",
+          "avatar": "starlight-guild/publicity.webp"
+        },
+        {
+          "role": "科研负责人",
+          "displayName": "孙文博",
+          "avatar": "starlight-guild/research-lead.webp"
+        },
+        {
+          "role": "实验工程师",
+          "displayName": "杨悦宁",
+          "avatar": "starlight-guild/experiment.webp"
+        },
+        {
+          "role": "学术编辑",
+          "displayName": "王嘉怡",
+          "avatar": "starlight-guild/academic-writer.webp"
         }
       ]
     },
@@ -509,7 +554,7 @@
     },
     {
       "id": "palace-court",
-      "revision": "2026-12-17.2",
+      "revision": "2026-12-21.2",
       "title": "紫禁风华",
       "description": "古典宫廷人物造型，戏感十足的职场角色。",
       "people": [
@@ -576,6 +621,36 @@
         {
           "roleId": "knowledge_operator",
           "displayName": "剪秋"
+        },
+        {
+          "role": "视频制作人",
+          "displayName": "安陵容",
+          "avatar": "palace-court/video.webp"
+        },
+        {
+          "role": "数据分析师",
+          "displayName": "翠果",
+          "avatar": "palace-court/data.webp"
+        },
+        {
+          "role": "视频策划",
+          "displayName": "瑛贵人",
+          "avatar": "palace-court/planning.webp"
+        },
+        {
+          "role": "用户研究员",
+          "displayName": "淳贵人",
+          "avatar": "palace-court/user-research.webp"
+        },
+        {
+          "role": "本地化专员",
+          "displayName": "芳若",
+          "avatar": "palace-court/localization.webp"
+        },
+        {
+          "role": "命理顾问",
+          "displayName": "司天监",
+          "avatar": "palace-court/astrologer.webp"
         }
       ]
     },
@@ -653,7 +728,7 @@
     },
     {
       "id": "watchtower",
-      "revision": "2026-12-21.1",
+      "revision": "2026-12-21.2",
       "title": "长夜守望",
       "description": "长剑、渡鸦与号角化作金属纹章，守城人各有一枚徽记。",
       "people": [
@@ -720,12 +795,17 @@
         {
           "roleId": "knowledge_operator",
           "displayName": "学士"
+        },
+        {
+          "role": "网关运维工程师",
+          "displayName": "渡口官",
+          "avatar": "watchtower/gateway.webp"
         }
       ]
     },
     {
       "id": "imperial-portraits",
-      "revision": "2026-12-21.1",
+      "revision": "2026-12-21.2",
       "title": "历代帝王",
       "description": "从嬴政到武则天，云纹与金彩衬出历代帝王的风采。",
       "people": [
@@ -797,7 +877,7 @@
     },
     {
       "id": "misty-harbor",
-      "revision": "2026-12-21.1",
+      "revision": "2026-12-21.2",
       "title": "雾港群像",
       "description": "黑白线条配上一抹亮色，勾勒港城街头的侦探与居民。",
       "people": [
@@ -864,6 +944,621 @@
         {
           "roleId": "knowledge_operator",
           "displayName": "Siileng Oran"
+        },
+        {
+          "role": "科研负责人",
+          "displayName": "Jean Vicquemare",
+          "avatar": "misty-harbor/research-lead.webp"
+        },
+        {
+          "role": "文献研究员",
+          "displayName": "Lena",
+          "avatar": "misty-harbor/librarian.webp"
+        },
+        {
+          "role": "统计分析师",
+          "displayName": "Rene Arnoux",
+          "avatar": "misty-harbor/statistician.webp"
+        },
+        {
+          "role": "实验工程师",
+          "displayName": "Ruby",
+          "avatar": "misty-harbor/experiment.webp"
+        },
+        {
+          "role": "数据质检员",
+          "displayName": "Trant Heidelstam",
+          "avatar": "misty-harbor/data-quality.webp"
+        },
+        {
+          "role": "学术编辑",
+          "displayName": "Acele Berger",
+          "avatar": "misty-harbor/academic-writer.webp"
+        },
+        {
+          "role": "学习教练",
+          "displayName": "Cuno",
+          "avatar": "misty-harbor/coach.webp"
+        },
+        {
+          "role": "客服专员",
+          "displayName": "Noid",
+          "avatar": "misty-harbor/customer-service.webp"
+        }
+      ]
+    },
+    {
+      "id": "ancient-heroes",
+      "revision": "2026-12-21.2",
+      "title": "刀塔群英",
+      "description": "祈求者、昆卡与拉比克集结，魔法与钢铁交织成一支英雄战队。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "祈求者"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "昆卡"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "神谕者"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "自然先知"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "修补匠"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "天涯墨客"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "军团指挥官"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "光之守卫"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "虚空假面"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "天穹守望者"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "宙斯"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "炼金术士"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "沉默术士"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "陈"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "破晓辰星"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "拉比克"
+        }
+      ]
+    },
+    {
+      "id": "lucky-immortals",
+      "revision": "2026-12-21.2",
+      "title": "福星小神仙",
+      "description": "孙悟空扛起金箍棒，月老捧着红线，软陶般的小神仙齐聚一堂。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "孙悟空"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "龙王"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "太上老君"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "顺风耳"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "哪吒"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "嫦娥"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "二郎神"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "雷公"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "灶王爷"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "千里眼"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "福星"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "财神"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "孟婆"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "月老"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "猪八戒"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "寿星"
+        },
+        {
+          "role": "成长顾问",
+          "displayName": "禄星",
+          "avatar": "lucky-immortals/growth.webp"
+        }
+      ]
+    },
+    {
+      "id": "tea-sketch",
+      "revision": "2026-12-21.2",
+      "title": "午后茶单",
+      "description": "从一杯拿铁到一壶龙井，手绘菜单上还有清酒和莫吉托。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "拿铁"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "美式"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "乌龙"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "白兰地"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "冷萃"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "冻顶乌龙"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "柠檬红茶"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "麦茶"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "水仙"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "朗姆"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "香槟"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "雪莉"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "银针"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "白牡丹"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "大吉岭"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "茉莉"
+        },
+        {
+          "role": "招聘专员",
+          "displayName": "龙舌兰",
+          "avatar": "tea-sketch/recruiter.webp"
+        },
+        {
+          "role": "公文专员",
+          "displayName": "清酒",
+          "avatar": "tea-sketch/writer.webp"
+        },
+        {
+          "role": "命理顾问",
+          "displayName": "普洱",
+          "avatar": "tea-sketch/astrologer.webp"
+        },
+        {
+          "role": "美食顾问",
+          "displayName": "莫吉托",
+          "avatar": "tea-sketch/dining.webp"
+        },
+        {
+          "role": "教师",
+          "displayName": "龙井",
+          "avatar": "tea-sketch/teacher.webp"
+        },
+        {
+          "role": "会议助理",
+          "displayName": "抹茶",
+          "avatar": "tea-sketch/minutes.webp"
+        },
+        {
+          "role": "舆情分析师",
+          "displayName": "铁观音",
+          "avatar": "tea-sketch/media.webp"
+        },
+        {
+          "role": "健康顾问",
+          "displayName": "碧螺春",
+          "avatar": "tea-sketch/health.webp"
+        },
+        {
+          "role": "财务主管",
+          "displayName": "大红袍",
+          "avatar": "tea-sketch/finance.webp"
+        },
+        {
+          "role": "内容负责人",
+          "displayName": "桂花乌龙",
+          "avatar": "tea-sketch/content.webp"
+        },
+        {
+          "role": "增长运营",
+          "displayName": "凤凰单丛",
+          "avatar": "tea-sketch/growth.webp"
+        },
+        {
+          "role": "研发负责人",
+          "displayName": "摩卡",
+          "avatar": "tea-sketch/engineering.webp"
+        },
+        {
+          "role": "用户运营",
+          "displayName": "澳白",
+          "avatar": "tea-sketch/community.webp"
+        },
+        {
+          "role": "体验测试员",
+          "displayName": "卡布奇诺",
+          "avatar": "tea-sketch/tester.webp"
+        }
+      ]
+    },
+    {
+      "id": "creative-studio",
+      "revision": "2026-12-21.2",
+      "title": "灵感片场",
+      "description": "从金庸的江湖到宫崎骏的画笔，作家、导演和艺术家同台开工。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "李安"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "华特·迪士尼"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "乔治·卢卡斯"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "雷军"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "宫本茂"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "草间弥生"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "罗杰·伊伯特"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "詹姆斯·卡梅隆"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "杰克·韦尔奇"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "福尔摩斯"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "理查德·布兰森"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "松下幸之助"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "金斯伯格"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "汤姆·汉克斯"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "三毛"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "托尔金"
+        },
+        {
+          "role": "叙事策划",
+          "displayName": "诺兰",
+          "avatar": "creative-studio/story.webp"
+        },
+        {
+          "role": "编剧",
+          "displayName": "金庸",
+          "avatar": "creative-studio/writer.webp"
+        },
+        {
+          "role": "文学顾问",
+          "displayName": "张爱玲",
+          "avatar": "creative-studio/novelist.webp"
+        },
+        {
+          "role": "漫剧制作人",
+          "displayName": "斯坦·李",
+          "avatar": "creative-studio/producer.webp"
+        },
+        {
+          "role": "漫剧导演",
+          "displayName": "宫崎骏",
+          "avatar": "creative-studio/director.webp"
+        },
+        {
+          "role": "漫剧编剧",
+          "displayName": "J.K.罗琳",
+          "avatar": "creative-studio/script.webp"
+        },
+        {
+          "role": "世界观编剧",
+          "displayName": "乔治·R·R·马丁",
+          "avatar": "creative-studio/world.webp"
+        },
+        {
+          "role": "情感编剧",
+          "displayName": "琼瑶",
+          "avatar": "creative-studio/romance.webp"
+        },
+        {
+          "role": "美术设计师",
+          "displayName": "梵高",
+          "avatar": "creative-studio/artist.webp"
+        },
+        {
+          "role": "视频剪辑师",
+          "displayName": "沃尔特·默奇",
+          "avatar": "creative-studio/editor.webp"
+        },
+        {
+          "role": "喜剧演员",
+          "displayName": "憨豆先生",
+          "avatar": "creative-studio/comedian.webp"
+        },
+        {
+          "role": "文化评论员",
+          "displayName": "苏轼",
+          "avatar": "creative-studio/critic.webp"
+        },
+        {
+          "role": "宣传片制作人",
+          "displayName": "斯皮尔伯格",
+          "avatar": "creative-studio/promo.webp"
+        },
+        {
+          "role": "音乐制作人",
+          "displayName": "周杰伦",
+          "avatar": "creative-studio/music.webp"
+        },
+        {
+          "role": "音乐视频制作人",
+          "displayName": "迈克尔·杰克逊",
+          "avatar": "creative-studio/mv.webp"
+        }
+      ]
+    },
+    {
+      "id": "office-advisors",
+      "revision": "2026-12-21.2",
+      "title": "顾问小队",
+      "description": "小超、律姐和财婶搭档，芒哥与研叔负责投研。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "小超"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "律姐"
+        },
+        {
+          "role": "财税顾问",
+          "displayName": "财婶",
+          "avatar": "office-advisors/tax.webp"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "芒哥"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "研叔"
+        }
+      ]
+    },
+    {
+      "id": "tech-portraits",
+      "revision": "2026-12-21.2",
+      "title": "科技面孔",
+      "description": "科技圈人物的写实肖像，搭配短昵称。",
+      "people": [
+        {
+          "roleId": "coo",
+          "displayName": "Altman"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "仁勋"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "周子"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "盖茨"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "库克"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "小扎"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "Ama"
+        }
+      ]
+    },
+    {
+      "id": "celestial-office",
+      "revision": "2026-12-21.2",
+      "title": "天庭上班族",
+      "description": "太白金星、鲁班与织女换上工装，用神话花名搭配默认岗位插画。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "太白金星"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "西王母"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "钟馗"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "九天玄女"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "鲁班"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "织女"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "二郎神"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "托塔天王"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "大禹"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "神农"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "百花仙子"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "赵公明"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "獬豸"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "伯乐"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "值日功曹"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "仓颉"
         }
       ]
     }
