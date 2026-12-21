@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-17.2",
-  "cdnBase": "https://cdn.jsdelivr.net/gh/aihuanxi/puteam-public-assets@v3/team-themes/",
+  "revision": "2026-12-21.1",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/aihuanxi/puteam-public-assets@1833f792bfd4c22ed72e93d28c3c0f8fd686b8d9/team-themes/",
   "themes": [
     {
       "id": "song-craft",
+      "revision": "2026-12-17.2",
       "title": "大宋百工",
       "description": "宋代市井百业匠人风，古韵雅致的团队群像。",
       "people": [
@@ -76,6 +77,7 @@
     },
     {
       "id": "northern-song",
+      "revision": "2026-12-17.2",
       "title": "北宋名士",
       "description": "北宋文臣名家水墨肖像，儒雅干练的协作阵容。",
       "people": [
@@ -147,6 +149,7 @@
     },
     {
       "id": "tea-coffee-house",
+      "revision": "2026-12-17.2",
       "title": "茶咖物语",
       "description": "精品茶饮与咖啡特调插画，轻松明快的日常陪伴。",
       "people": [
@@ -218,6 +221,7 @@
     },
     {
       "id": "starlight-guild",
+      "revision": "2026-12-17.2",
       "title": "星澜幻境",
       "description": "二次元幻想角色立绘，鲜活灵动的团队形象。",
       "people": [
@@ -289,6 +293,7 @@
     },
     {
       "id": "fairytale-cast",
+      "revision": "2026-12-17.2",
       "title": "童话奇境",
       "description": "经典动画角色造型，温暖活泼的创意小队。",
       "people": [
@@ -360,6 +365,7 @@
     },
     {
       "id": "global-studio",
+      "revision": "2026-12-17.2",
       "title": "现代职场",
       "description": "国际现代职场写实肖像，简约专业的商务风格。",
       "people": [
@@ -431,6 +437,7 @@
     },
     {
       "id": "hall-of-fame",
+      "revision": "2026-12-17.2",
       "title": "时代群星",
       "description": "世界商界与科技名人漫画肖像，大师级梦之队。",
       "people": [
@@ -502,6 +509,7 @@
     },
     {
       "id": "palace-court",
+      "revision": "2026-12-17.2",
       "title": "紫禁风华",
       "description": "古典宫廷人物造型，戏感十足的职场角色。",
       "people": [
@@ -573,6 +581,7 @@
     },
     {
       "id": "football-legends",
+      "revision": "2026-12-17.2",
       "title": "绿茵传奇",
       "description": "世界足坛传奇名宿插画，默契冲锋的冠军阵容。",
       "people": [
@@ -639,6 +648,222 @@
         {
           "roleId": "knowledge_operator",
           "displayName": "伊涅斯塔"
+        }
+      ]
+    },
+    {
+      "id": "watchtower",
+      "revision": "2026-12-21.1",
+      "title": "长夜守望",
+      "description": "长剑、渡鸦与号角化作金属纹章，守城人各有一枚徽记。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "传令官"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "总司令"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "首席游骑兵"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "造册官"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "筑城者"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "铸纹师"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "守门人"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "守夜人"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "哨长"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "游骑兵"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "渡鸦"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "军需官"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "律法官"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "事务官"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "记录官"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "学士"
+        }
+      ]
+    },
+    {
+      "id": "imperial-portraits",
+      "revision": "2026-12-21.1",
+      "title": "历代帝王",
+      "description": "从嬴政到武则天，云纹与金彩衬出历代帝王的风采。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "嬴政"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "刘邦"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "胤禛"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "姬昌"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "朱棣"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "赵佶"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "赵匡胤"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "大禹"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "杨坚"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "刘彻"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "李世民"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "刘启"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "赵祯"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "武则天"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "刘恒"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "弘历"
+        }
+      ]
+    },
+    {
+      "id": "misty-harbor",
+      "revision": "2026-12-21.1",
+      "title": "雾港群像",
+      "description": "黑白线条配上一抹亮色，勾勒港城街头的侦探与居民。",
+      "people": [
+        {
+          "roleId": "super-assistant",
+          "displayName": "Harry Du Bois"
+        },
+        {
+          "roleId": "coo",
+          "displayName": "Joyce Messier"
+        },
+        {
+          "roleId": "sentinel",
+          "displayName": "Kim Kitsuragi"
+        },
+        {
+          "roleId": "pm",
+          "displayName": "Andre"
+        },
+        {
+          "roleId": "coder",
+          "displayName": "Soona Luukanen-Kilde"
+        },
+        {
+          "roleId": "ui_designer",
+          "displayName": "Elizabeth Beaufort"
+        },
+        {
+          "roleId": "qa",
+          "displayName": "Paledriver"
+        },
+        {
+          "roleId": "itops",
+          "displayName": "Measurehead"
+        },
+        {
+          "roleId": "pmo",
+          "displayName": "Pryce"
+        },
+        {
+          "roleId": "researcher",
+          "displayName": "Lilienne Roux"
+        },
+        {
+          "roleId": "marketer",
+          "displayName": "Klaasje Amandou"
+        },
+        {
+          "roleId": "investment-analyst",
+          "displayName": "Titus Hardie"
+        },
+        {
+          "roleId": "lawyer",
+          "displayName": "Guillaume Bevy"
+        },
+        {
+          "roleId": "hrd",
+          "displayName": "Evrart Claire"
+        },
+        {
+          "roleId": "secretary",
+          "displayName": "Garte"
+        },
+        {
+          "roleId": "knowledge_operator",
+          "displayName": "Siileng Oran"
         }
       ]
     }
